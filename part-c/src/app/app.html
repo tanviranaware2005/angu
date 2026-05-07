@@ -1,0 +1,14 @@
+<h1>{{title()}}</h1>
+<input type="text" name="Name" #name placeholder="enter your name">
+<input type="text" name="address" #address placeholder="enter your address">
+<input type="text" name="contact" #contact placeholder="enter your contact">
+<input type="email" name="email" #email placeholder="enter your email">
+<input type="password" name="pass" #pass placeholder="enter your password">
+
+<button (click)="getValue(name.value,address.value,contact.value,email.value,pass.value)">Submit</button>
+
+<h1>your register data</h1>
+<br>
+<p>Name:{{displayname}}</p>
+<p>address:{{displayadd}}</p>
+<p>contact:{{ displaycontact}}</p>
